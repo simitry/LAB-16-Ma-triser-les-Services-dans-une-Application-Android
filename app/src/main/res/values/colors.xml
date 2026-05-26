@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Resource file that stores reusable app colors. -->
+<resources>
+    <!-- Primary purple used by the AppCompat theme. -->
+    <color name="purple_500">#6200EE</color>
+    <!-- Darker purple used by the status bar color. -->
+    <color name="purple_700">#3700B3</color>
+    <!-- Accent teal used for highlighted controls. -->
+    <color name="teal_200">#03DAC5</color>
+</resources>

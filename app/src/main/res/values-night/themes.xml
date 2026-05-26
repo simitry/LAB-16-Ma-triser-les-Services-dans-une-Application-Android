@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Night-mode resource file that keeps the app on AppCompat instead of Material3. -->
+<resources>
+    <!-- Dark variant of the same AppCompat theme used by MainActivity. -->
+    <style name="Theme.ServiceChronometreJava" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Main brand color used by AppCompat widgets in night mode. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <!-- Dark color used by system UI areas such as the status bar in night mode. -->
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <!-- Accent color used by interactive controls in night mode. -->
+        <item name="colorAccent">@color/teal_200</item>
+    </style>
+</resources>

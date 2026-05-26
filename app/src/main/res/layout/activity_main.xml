@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Root vertical layout that places the stopwatch text and buttons in one column. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <!-- TextView that displays the elapsed stopwatch time. -->
+    <!-- android:id lets MainActivity find and update this view. -->
+    <!-- android:layout_width and android:layout_height keep the view only as large as its content. -->
+    <!-- android:text sets the initial timer value before the service starts. -->
+    <!-- android:textSize makes the timer easy to read. -->
+    <TextView
+        android:id="@+id/tvTemps"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:00"
+        android:textSize="48sp" />
+
+    <!-- Button that starts and binds to the foreground service. -->
+    <!-- android:id lets MainActivity attach a click listener to this button. -->
+    <!-- android:layout_width and android:layout_height keep the button compact. -->
+    <!-- android:text shows the French label on the button. -->
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DÉMARRER SERVICE" />
+
+    <!-- Button that sends the STOP action and unbinds from the service. -->
+    <!-- android:id lets MainActivity attach a click listener to this button. -->
+    <!-- android:layout_width and android:layout_height keep the button compact. -->
+    <!-- android:text shows the French stop label on the button. -->
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ARRÊTER SERVICE" />
+</LinearLayout>

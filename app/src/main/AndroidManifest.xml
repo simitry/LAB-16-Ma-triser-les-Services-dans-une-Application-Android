@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Manifest file that describes the application, permissions, activities, and services. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- POST_NOTIFICATIONS is needed on Android 13+ so the foreground service notification can be shown. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- FOREGROUND_SERVICE allows the app to run a foreground service on Android 9+ behavior. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <!-- FOREGROUND_SERVICE_DATA_SYNC matches the dataSync foregroundServiceType on Android 14+. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+
+    <!-- Application tag contains app-wide configuration and component declarations. -->
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="ServiceChronometreJava"
+        android:roundIcon="@drawable/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ServiceChronometreJava">
+
+        <!-- MainActivity is the first screen opened when the app starts. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <!-- MAIN marks this activity as an app entry point. -->
+            <intent-filter>
+
+                <!-- ACTION_MAIN tells Android this activity can be launched directly. -->
+                <action android:name="android.intent.action.MAIN" />
+
+                <!-- CATEGORY_LAUNCHER shows this activity in the app launcher. -->
+                <category android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+        </activity>
+
+        <!-- ChronometreService is the foreground and bound service used by the stopwatch. -->
+        <service
+            android:name=".ChronometreService"
+            android:foregroundServiceType="dataSync"
+            android:exported="false" />
+        <!-- foregroundServiceType is required for modern Android versions when using a foreground service. -->
+        <!-- exported=false prevents other apps from accessing this service. -->
+
+    </application>
+</manifest>
